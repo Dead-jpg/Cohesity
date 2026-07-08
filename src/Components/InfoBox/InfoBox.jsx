@@ -10,7 +10,7 @@ const InfoBox = () => {
             <div className="why-attend-container">
                 <div className="attend-card">
                     <img
-                        src="https://cached-services.splashthat.com/service/image-transform?src=//d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/e98265b6a7da43f657f3786080221c77.icon-protect-and-secure-56x56.svg"
+                        src="https://d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/e98265b6a7da43f657f3786080221c77.icon-protect-and-secure-56x56.svg"
                         alt="Cyber Resilience"
                     />
 
@@ -24,7 +24,7 @@ const InfoBox = () => {
 
                 <div className="attend-card">
                     <img
-                        src="https://cached-services.splashthat.com/service/image-transform?src=//d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/ee5011b4436e4e092187d3b16529b267.icon-unlock-56x56.svg"
+                        src="https://d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/ee5011b4436e4e092187d3b16529b267.icon-unlock-56x56.svg"
                         alt="Secure Enterprise"
                     />
 
@@ -38,7 +38,7 @@ const InfoBox = () => {
 
                 <div className="attend-card">
                     <img
-                        src="https://cached-services.splashthat.com/service/image-transform?src=//d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/3d7c1539201b30c48f01baf6f033f414.icon-ai-powered-56x56.svg"
+                        src="https://d3m889aznlr23d.cloudfront.net/img/events/id/459/459371964/assets/3d7c1539201b30c48f01baf6f033f414.icon-ai-powered-56x56.svg"
                         alt="AI Ready Data"
                     />
 
