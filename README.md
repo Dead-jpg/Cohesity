@@ -1,16 +1,120 @@
-# React + Vite
+# 🎟️ Cohesity Catalyst Tour – Event Registration Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack event registration and administration platform developed for the **Cohesity Catalyst Tour: Mumbai**.
 
-Currently, two official plugins are available:
+The application streamlines event management through an interactive landing page, attendee registration system, contact form, and an admin dashboard for managing registrations and tracking attendee approval statuses.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+### 👥 Attendee Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Event Landing Page** – Interactive event website featuring event information, agenda, venue, and navigation.
+- **Registration System** – Collects attendee details such as name, corporate email, company, job title, phone number, country, and inviter.
+- **Form Validation** – Validates user inputs on both frontend and backend.
+- **Corporate Email Validation** – Restricts event registration to valid corporate email addresses.
+- **Duplicate Prevention** – Prevents multiple registrations using the same email address.
+- **Registration Confirmation** – Displays a success screen after successful submission.
+- **Calendar Integration** – Allows attendees to add event details to their calendars.
+- **Contact Form** – Enables visitors to send messages and queries to the event team.
+- **CAPTCHA Verification** – Integrates Cloudflare Turnstile to protect contact form submissions.
 
-## Expanding the ESLint configuration
+### 📊 Admin Dashboard
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Registration Management** – View and manage all submitted attendee registrations.
+- **Registration Overview** – Displays attendee details, company, job role, country, inviter, and registration date.
+- **Search Functionality** – Search registrations by name, company, email, or inviter.
+- **Status Filtering** – Filter registrations by All, Pending, Approved, and Disapproved.
+- **Approval Management** – Approve or disapprove attendee registrations.
+- **Delete Records** – Remove disapproved registration records.
+- **Email Integration** – Supports automated email communication through EmailJS.
+- **Error Logging** – Records server-side errors for troubleshooting.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, JavaScript, Vite |
+| UI Frameworks | Material UI, Bootstrap, CSS |
+| Routing | React Router |
+| Icons | React Icons |
+| Maps | Leaflet, React Leaflet |
+| Backend | Node.js, Express.js |
+| Data Storage | JSON Database (db.json) |
+| Email Integration | EmailJS, Web3Forms |
+| CAPTCHA | Cloudflare Turnstile |
+| Security | Helmet, CORS, Input Validation |
+| Development Tools | ESLint, npm |
+
+## 📁 Project Structure
+
+```text
+Cohesity/
+│
+├── public/
+│   ├── _redirects
+│   ├── favicon.svg
+│   └── icons.svg
+│
+├── src/
+│   │
+│   ├── Components/
+│   │   ├── Agenda/
+│   │   ├── ContactModal/
+│   │   ├── Footer/
+│   │   ├── Header/
+│   │   ├── Hero/
+│   │   ├── Info/
+│   │   ├── InfoBox/
+│   │   ├── Map/
+│   │   ├── Register/
+│   │   └── Splash/
+│   │
+│   ├── Dashboard/
+│   │   └── Admin/
+│   │
+│   ├── assets/
+│   │
+│   ├── utils/
+│   │   ├── db.js
+│   │   └── validation.js
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── db.json
+├── server.js
+├── logger.js
+├── package.json
+├── vite.config.js
+└── vercel.json
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Dead-jpg/Cohesity.git
+
+cd Cohesity
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file in the root directory.
+
+```env
+PORT=3001
+
+VITE_API_URL=http://localhost:3001
+
+# Cloudflare Turnstile
+TURNSTILE_SECRET
